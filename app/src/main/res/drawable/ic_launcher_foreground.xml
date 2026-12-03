@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- древко -->
+    <path
+        android:fillColor="#9AA7B6"
+        android:pathData="M33,28 h5 v52 h-5 z" />
+    <!-- полотнище: три полосы -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M38,30 h38 v10 h-38 z" />
+    <path
+        android:fillColor="#2456C8"
+        android:pathData="M38,40 h38 v10 h-38 z" />
+    <path
+        android:fillColor="#D8243C"
+        android:pathData="M38,50 h38 v10 h-38 z" />
+</vector>

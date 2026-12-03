@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlagSugd</string>
+    <string name="subtitle">Навёл камеру на флаг — узнал страну и получил название для чата</string>
+    <string name="shoot">📷 Снять флаг</string>
+    <string name="gallery">🖼 Из галереи / скриншот</string>
+    <string name="tiktok">▶ Открыть TikTok</string>
+    <string name="copy">📋 Скопировать название</string>
+    <string name="speak">Озвучивать название</string>
+    <string name="result_idle">Сделай фото флага (или выбери скриншот из чата TikTok) — покажу название страны.</string>
+    <string name="result_empty">Не получилось прочитать картинку. Попробуй ещё раз.</string>
+    <string name="result_unsure">Не уверен, что это за флаг 😕 Вот ближайшие варианты — проверь сам:</string>
+    <string name="result_best">Похоже, это %1$s %2$s\nУверенность: %3$d%%</string>
+    <string name="result_others">Все варианты:</string>
+    <string name="copied">«%1$s» скопировано — вставь в чат</string>
+    <string name="hint">TikTok не разрешает приложениям писать в чужой чат автоматически, поэтому название копируется в буфер: открой чат и вставь (долгое нажатие → «Вставить»).</string>
+</resources>
