@@ -24,17 +24,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Assemble debug APK
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set +e
-          gradle assembleDebug --no-daemon --stacktrace 2>&1 | tee build.log
-          code=${PIPESTATUS[0]}
-          if [ "$code" -ne 0 ]; then
-            tail -c 40000 build.log > build-tail.log
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "build-fail-$GITHUB_RUN_ID" --body-file build-tail.log || true
-          fi
-          exit "$code"
+        run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
