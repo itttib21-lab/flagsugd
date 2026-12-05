@@ -111,20 +111,35 @@ VR-риг создаётся только у локального игрока. 
 
 > Если Unity пишет, что OpenXR loader не найден, сначала откройте XR Plug-in Management и включите OpenXR хотя бы для одной платформы — это создаст `XRGeneralSettings`, которые инициализирует `VRPlayerRig`.
 
-## Сборка
+## Готовый EXE‑лаунчер
 
-1. Откройте **File → Build Profiles**.
-2. Выберите Windows Standalone, x64.
-3. Убедитесь, что сцена `Assets/Scenes/Arena.unity` добавлена в список сцен.
-4. Нажмите **Build**.
-5. Запустите собранный `.exe` на хосте и клиентах.
+В корне проекта лежит **`ToiletCityLauncher.exe`** — Windows x64‑приложение.
 
-Сцена уже добавлена в `ProjectSettings/EditorBuildSettings.asset`.
+- Если рядом уже собрана `Build/Windows/ToiletCity.exe`, лаунчер запускает её.
+- Если игры ещё нет, лаунчер находит Unity Hub и открывает этот проект.
+- Если Unity Hub не установлен, лаунчер предложит открыть страницу загрузки Unity.
+
+Исходник лаунчера: `Tools/Launcher/main.c`. Пересобрать его можно командой `Tools/Launcher/build.sh` при установленном Zig.
+
+> `ToiletCityLauncher.exe` — это лаунчер. Полноценный игровой EXE создаётся из Unity на вашем компьютере.
+
+## Сборка игры
+
+Самый быстрый способ:
+
+1. Откройте проект в Unity.
+2. Выберите меню **Toilet City → Build Windows x64**.
+3. Дождитесь окончания сборки.
+4. Запустите `Build/Windows/ToiletCity.exe` или `ToiletCityLauncher.exe`.
+
+Сцена `Assets/Scenes/Arena.unity` уже добавлена в `ProjectSettings/EditorBuildSettings.asset`. Логика сборки находится в `Assets/Editor/BuildStandalone.cs`.
 
 ## Структура кода
 
 ```text
 Assets/
+  Editor/
+    BuildStandalone.cs          # сборка Windows x64 через меню Unity
   Scenes/
     Arena.unity                 # сцена с Bootstrap, NetworkManager и сетевым менеджером
   Scripts/
@@ -146,6 +161,11 @@ Assets/
       PrimitiveFactory.cs       # создание геометрии и материалов
     Combat/
       CombatEffects.cs          # трассеры, искры, дуга удара
+
+Tools/
+  Launcher/
+    main.c                      # исходник Windows EXE‑лаунчера
+    build.sh                    # пересборка лаунчера через Zig
 ```
 
 ## Архитектурные решения
