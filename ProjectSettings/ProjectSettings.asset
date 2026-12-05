@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: 08ac03d8f47d64b1ca467032ce149421
+  companyName: FlagsUGD
+  productName: Toilet City VR Arena
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  fullscreenMode: 3
+  activeColorSpace: 1
+  activeInputHandler: 2
+  runInBackground: 1
+  allowHDRDisplaySupport: 0
+  usePlayerLog: 1
+  bakeCollisionMeshes: 0
+  forceSingleInstance: 0
+  resizableWindow: 1
+  macFullscreenMode: 1
+  d3d11FullscreenMode: 1
+  xboxFullscreenMode: 1
+  visibleInBackground: 1
+  allowFullscreenSwitch: 1
+  forceSDKResolution: 0
+  forceInstancePerWindow: 0
+  useMacAppStoreValidation: 0
+  macAppStoreValidation: 0
+  enableInternalProfiler: 0
+  enableFrameTimingStats: 0
+  enableHdrCalibration: 0
+  vSyncCount: 1
+  targetPixelDensity: 0
+  accelerator: 0
+  graphicsJobs: 0
+  graphicsJobMode: 0
+  switchNetServicesEnabled: 0
+  switchEnableFileSystem: 0
+  cloudProjectId:
+  organizationId:
+  projectName: Toilet City VR Arena
+  displayVersion: 0.1.0
+  bundleVersion: 0.1.0
+  buildNumber:
+  androidMinSdkVersion: 22
+  androidTargetSdkVersion: 32
+  Android:
+    useAPKExpansionFiles: 0
+  iPhone:
+    sdkVersion: 988
+    iPhoneSdkVersion: 988
+    iPhoneTargetOSVersionString: 12.0
+  iOS:
+    iPodTouchAccelerometerFrequency: 60
+  XboxOne:
+    XboxOneSdkVersion: 0
+  PS4:
+    PS4SdkVersion: 0
+  PS5:
+    PS5SdkVersion: 0
+  webGL:
+    webGLThreads: 0
+    webGLExceptionSupport: 0
+    webGLPowerPreference: 2
+    webGLCompressionFormat: 1
+    webGLDecompressionFormat: 0
+    webGLDataCaching: 1
+    webGLWasmArithmeticExceptions: 0
+    webGLWasmStreaming: 0
+    webGLShowDiagnostics: 0
+    webGLEnableProfiler: 0
+    webGLDefaultScreenWidth: 960
+    webGLDefaultScreenHeight: 600
+    webGLMemoryInitializationMode: 1
+    webGLMemoryGrowthMode: 1
+    webGLMemoryInitializationFactor: 0.5
+    webGLMemoryGrowthFactor: 0.25
+    webGLMemoryMaximumGrowthFactor: 1.0
+  Linux:
+    architecture: 0
+  Windows:
+    gamePadBackendHint: 0
+    Wsa:
+      WSAHolographicRemotingEnabled: 0
+  macOS:
+    metalRuntimeValidation: 0
+  vulkan:
+    enablePreTransform: 0
+    enableLateLatching: 0
+    enableCommandBuffers: 0
+  switch:
+    nnfpEnable: 0
+  XR:
+    enableVirtualRealitySupported: 1
+    stereoRenderingPathDesktop: 2
+    stereoRenderingPathAndroid: 2
+    stereoRenderingPathiOS: 2
+    hololens:
+      depthBufferFormat: 1
+      depthBufferSharingMode: 2
+    Oculus:
+      sharedDepthBuffer: 1
+      dashSupport: 1
+    cardboard:
+      cardboardEnableCustomMesh: 0
